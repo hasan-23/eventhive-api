@@ -4,8 +4,8 @@ EventHive is a backend REST API for managing community events, ticket reservatio
 
 ## Live Links
 
-- **Live API URL:** `<add-your-vercel-url-here>`
-- **Interview Video:** `<add-your-drive-or-youtube-link-here>`
+- **Live API URL:** https://eventhive-api-beta.vercel.app
+- **Interview Video:** https://drive.google.com/file/d/1xX4KME5sQ8-mRW8oJOWlIkt7I4sPMGoq/view?usp=drive_link
 
 ## Tech Stack
 
